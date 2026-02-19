@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayesha | Bioinformatics Learning Platform</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --secondary-blue: #00509d;
+            --light-gray: #f4f7f6;
+            --dark-gray: #4a4a4a;
+            --white: #ffffff;
+        }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--white); 
+            color: var(--dark-gray);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Hero Section with Theme Colors */
+        .hero-section { 
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%); 
+            color: var(--white); 
+            padding: 120px 0;
+            border-bottom: 10px solid #e5e5e5; /* Light Gray highlight */
+        }
+
+        .intro-name {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #bdc3c7; /* Grayish blue */
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .navbar {
+            background-color: var(--white) !important;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .navbar-brand { 
+            font-weight: 700; 
+            color: var(--primary-blue) !important; 
+        }
+
+        .nav-link {
+            color: var(--dark-gray) !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: var(--secondary-blue) !important;
+        }
+
+        .btn-theme {
+            background-color: var(--white);
+            color: var(--primary-blue);
+            font-weight: 600;
+            border: 2px solid var(--white);
+            transition: all 0.3s;
+        }
+
+        .btn-theme:hover {
+            background-color: transparent;
+            color: var(--white);
+        }
+
+        .section-gray {
+            background-color: var(--light-gray);
+            padding: 80px 0;
+        }
+
+        .card { 
+            border: 1px solid #e0e0e0; 
+            transition: all 0.3s;
+            background-color: var(--white);
+        }
+
+        .card:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-color: var(--secondary-blue);
+        }
+
+        .footer { 
+            background: var(--primary-blue); 
+            color: var(--white); 
+            padding: 30px 0; 
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AYESHA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="pages/tutorials.html">Tutorials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/quizzes.html">Quizzes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/videos.html">Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pages/tools.html">Tools</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-center">
+        <div class="container">
+            <span class="intro-name">Hello, I am</span>
+            <h1 class="display-2 fw-bold mb-3">Ayesha</h1>
+            <h2 class="h3 fw-light mb-4 text-light">Bioinformatics Learning Platform</h2>
+            <p class="lead mb-5 opacity-75">Bridging the gap between Biology and Computational Science.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="pages/tutorials.html" class="btn btn-theme btn-lg px-5">Get Started</a>
+                <a href="#about" class="btn btn-outline-light btn-lg px-5">About Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section (White/Gray) -->
+    <section id="about" class="container my-5 py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-4" style="color: var(--primary-blue);">Expertise in Bioinformatics</h2>
+                <p>I am Ayesha, currently pursuing my studies in <strong>Bioinformatics</strong>. My mission is to provide a comprehensive platform for students and researchers to learn genetics and computational biology through interactive tools and resources.</p>
+                <ul class="list-unstyled">
+                    <li><i class="bi bi-check-circle-fill text-primary"></i> Genetics & Molecular Biology</li>
+                    <li><i class="bi bi-check-circle-fill text-primary"></i> Computational Tool Recommendations</li>
+                    <li><i class="bi bi-check-circle-fill text-primary"></i> Interactive Learning through Quizzes</li>
+                </ul>
+            </div>
+            <div class="col-lg-5 offset-lg-1 bg-light p-5 rounded shadow-sm">
+                <h4 class="mb-3">What you will find here:</h4>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge bg-secondary">Tutorials</span>
+                    <span class="badge bg-secondary">Genetics</span>
+                    <span class="badge bg-secondary">Quizzes</span>
+                    <span class="badge bg-secondary">Research Blogs</span>
+                    <span class="badge bg-secondary">Video Explanations</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation Cards Section (Gray background) -->
+    <section class="section-gray">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3 fw-bold">Learning Path</h3>
+                            <p class="text-muted small">Step-by-step bioinformatics tutorials from scratch.</p>
+                            <a href="pages/tutorials.html" class="text-primary text-decoration-none fw-bold">Explore Tutorials &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3 fw-bold">Test Knowledge</h3>
+                            <p class="text-muted small">Challenge yourself with interactive genetic quizzes.</p>
+                            <a href="pages/quizzes.html" class="text-primary text-decoration-none fw-bold">Take a Quiz &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="h5 mb-3 fw-bold">Tools & Resources</h3>
+                            <p class="text-muted small">Curated list of essential bioinformatics software.</p>
+                            <a href="pages/tools.html" class="text-primary text-decoration-none fw-bold">View Tools &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Ayesha | Bioinformatics Learning Platform</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
